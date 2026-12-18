@@ -1,5 +1,5 @@
 # Archived in 2026/12/17
-## Archived [homepgae-PhD](https://chengcheng6.github.io/homepage-PhD/) (old version of homepage during my PhD)
+## Archived [homepage-PhD](https://chengcheng6.github.io/homepage-PhD/) (old version of homepage during my PhD)
 <br>
 <br>
 
